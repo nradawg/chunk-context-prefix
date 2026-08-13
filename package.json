@@ -1,0 +1,22 @@
+{
+  "name": "chunk-context-prefix",
+  "version": "0.1.0",
+  "description": "Attach heading breadcrumbs to chunks without breaking the embedding budget, the source offsets, or the dedup hash.",
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "default": "./dist/index.js"
+    }
+  },
+  "files": ["dist", "README.md", "LICENSE"],
+  "scripts": { "build": "tsc", "prepack": "npm run build", "test": "vitest run" },
+  "keywords": ["rag", "chunking", "embeddings", "retrieval", "markdown", "citations"],
+  "author": "Nick Raddon",
+  "license": "MIT",
+  "repository": { "type": "git", "url": "git+https://github.com/nradawg/chunk-context-prefix.git" },
+  "engines": { "node": ">=18" },
+  "devDependencies": { "@types/node": "^26.1.2", "typescript": "^5.5.0", "vitest": "^2.0.0" }
+}
